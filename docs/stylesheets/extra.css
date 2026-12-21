@@ -40,22 +40,25 @@
   color: var(--md-default-fg-color--light);
 }
 
-.logo-mk {
+.logo {
   display: inline-block;
   line-height: 0;
   transition: opacity .3s;
 }
 
-.logo-mk:hover {
+.logo:hover {
   opacity: .6;
 }
 
-.md-copyright .logo-mk {
+.paticka-loga {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
   margin-bottom: .8rem;
 }
 
-.logo-mk--panel {
-  padding: 1rem 1.2rem;
+[data-md-color-scheme="slate"] .logo--barevne {
+  padding: .8rem;
   border-radius: .2rem;
-  background-color: var(--md-primary-fg-color);
+  background-color: #fff;
 }
