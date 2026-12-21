@@ -39,3 +39,23 @@
   font-size: .85em;
   color: var(--md-default-fg-color--light);
 }
+
+.logo-mk {
+  display: inline-block;
+  line-height: 0;
+  transition: opacity .3s;
+}
+
+.logo-mk:hover {
+  opacity: .6;
+}
+
+.md-copyright .logo-mk {
+  margin-bottom: .8rem;
+}
+
+.logo-mk--panel {
+  padding: 1rem 1.2rem;
+  border-radius: .2rem;
+  background-color: var(--md-primary-fg-color);
+}

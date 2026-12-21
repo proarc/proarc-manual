@@ -4,6 +4,7 @@ theme:
   logo: images/logo-proarc-7.svg
   favicon: images/favicon.ico
   name: material
+  custom_dir: overrides
   language: cs
   font:
     text: Roboto

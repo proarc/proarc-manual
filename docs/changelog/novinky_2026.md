@@ -6,6 +6,8 @@ status: new
 
 Přehled funkcí, které v ProArcu přibyly v roce 2026 díky projektu podpořenému z programu **VISK 1** Ministerstva kultury ČR, a dalších změn vydaných během roku. U funkcí s vlastní stránkou najdete odkaz na podrobný postup.
 
+[![Ministerstvo kultury](../images/logo-mk-bile.svg){ width=140 height=80 }](https://www.mk.gov.cz){ .logo-mk .logo-mk--panel target=_blank rel=noopener }
+
 !!! info "Kde funkce najdete"
     Stránka popisuje **ProArc 5.1.8** a **ProArc Klient 2.5.10**.
 

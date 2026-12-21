@@ -1,0 +1,17 @@
+{#- Upravená šablona Material for MkDocs: logo Ministerstva kultury v patičce -#}
+<div class="md-copyright">
+  <a class="logo-mk" href="https://www.mk.gov.cz" target="_blank" rel="noopener">
+    <img src="{{ 'images/logo-mk-bile.svg' | url }}" alt="Ministerstvo kultury" width="140" height="80">
+  </a>
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>
