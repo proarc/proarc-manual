@@ -4,7 +4,7 @@ status: new
 
 # Nové funkce v ProArcu 2026
 
-Přehled funkcí, které v ProArcu přibyly v roce 2026 díky projektu podpořenému z programu **VISK 1** Ministerstva kultury ČR, a dalších změn vydaných během roku. U funkcí s vlastní stránkou najdete odkaz na podrobný postup.
+Přehled funkcí, které v ProArcu přibyly v roce 2026 díky projektu podpořenému z programu **VISK&nbsp;1** Ministerstva kultury ČR, a dalších změn vydaných během roku. U funkcí s vlastní stránkou najdete odkaz na podrobný postup.
 
 [![Ministerstvo kultury](../images/logo-mk-barevne.png){ width=139 height=80 }](https://www.mk.gov.cz){ .logo .logo--barevne target=_blank rel=noopener }
 

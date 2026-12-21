@@ -15,7 +15,7 @@ Podporuje [standardy Národní digitální knihovny (NDK)](https://standardy.ndk
 
 [Zobrazit všechny novinky :octicons-arrow-right-24:](./changelog/novinky_2026.md){ .md-button }
 
-<p class="novinky-banner__note">Vývoj podpořilo Ministerstvo kultury ČR z programu VISK 1.</p>
+<p class="novinky-banner__note">Vývoj podpořilo Ministerstvo kultury ČR z programu VISK&nbsp;1.</p>
 
 </div>
 
