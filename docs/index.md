@@ -9,7 +9,7 @@ Podporuje [standardy Národní digitální knihovny (NDK)](https://standardy.ndk
 <p class="novinky-banner__title">Nové funkce v ProArcu vyvinuté v roce 2026</p>
 
 - **Podpora standardů NDK zveřejněných v roce 2025** a formátu MODS 3.8
-- **Rychlejší práce s periodiky**: zakládání čísel a rozřazení stran
+- **Rychlejší práce s periodiky**: zakládání čísel, hromadná úprava a rozřazení stran
 - **Přihlášení přes Keycloak**, priority procesů a statistiky
 - **Export do Krameria 7** s výběrem sbírky a přepisem metadat
 

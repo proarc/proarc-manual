@@ -5,6 +5,7 @@
 
 ## Tvorba metadat
 - [Hromadné zakládání NDK Čísel přes funkci "Více"](../jak_zpracovat_dokument/hromadne_zakladani_NDK_cisel_pres_funkci_Vice.md)
+- [Hromadná úprava čísel, monografií a příloh](./hromadna_uprava_cisel.md)
 - [Sbalování a rozbalování elementů ve formuláři](./sbalovani_elementu_formulare.md)
 - [Autorskoprávní metadata a licence Creative Commons](./autorskopravni_metadata_copyrightMD.md)
 - [Donátor](./donator.md)

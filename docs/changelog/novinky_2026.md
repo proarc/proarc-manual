@@ -14,7 +14,7 @@ Přehled funkcí, které v ProArcu přibyly v roce 2026 díky projektu podpořen
 ## Hlavní změny
 
 - **[Nové standardy a metadata](#nove-standardy-a-metadata)**: standardy NDK zveřejněné v roce 2025, MODS 3.8, autorskoprávní metadata a donátor.
-- **[Rychlejší práce s periodiky](#rychlejsi-prace-s-periodiky)**: zakládání čísel a rozřazení stran.
+- **[Rychlejší práce s periodiky](#rychlejsi-prace-s-periodiky)**: zakládání čísel, hromadná úprava a rozřazení stran.
 - **[Procesy](#sprava-procesu) a [přihlášení](#prihlaseni-uzivatele-a-statistiky)**: priority procesů, přihlášení přes Keycloak a statistiky.
 - **[Import, export a Kramerius](#import-export-a-kramerius)**: výběr sbírky a přepis metadat.
 
@@ -31,6 +31,7 @@ Přehled funkcí, které v ProArcu přibyly v roce 2026 díky projektu podpořen
 ## Rychlejší práce s periodiky
 
 - **Zakládání čísel přes Více.** Celé řadě čísel rovnou doplníte siglu a čárové kódy. [Postup](../jak_zpracovat_dokument/hromadne_zakladani_NDK_cisel_pres_funkci_Vice.md)
+- **Hromadná úprava.** Vybrané údaje změníte u více čísel, monografií nebo příloh najednou. [Postup](../uzitecne_funkce/hromadna_uprava_cisel.md)
 - **Rozřazení stran do čísel.** Strany celého ročníku rozdělíte do jednotlivých čísel najednou, podle reprezentativní nebo například titulní strany. [Postup](../uzitecne_funkce/rozrazeni_stran.md)
 - **Reindexace z vyšší úrovně.** Pořadí stran přepočítáte najednou třeba pro celý ročník včetně příloh. V editoru ročníku klikněte nad seznamem objektů na ikonu **Reindexovat**.
 

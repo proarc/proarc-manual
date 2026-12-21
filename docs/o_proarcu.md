@@ -14,7 +14,7 @@ Systém je volně dostupný pod licencí [GNU GPLv3](https://github.com/proarc/p
     === "Novinky 2026"
 
         - **Podpora standardů NDK zveřejněných v roce 2025** a formátu MODS 3.8.
-        - **Rychlejší práce s periodiky**: zakládání čísel a rozřazení stran.
+        - **Rychlejší práce s periodiky**: zakládání čísel, hromadná úprava a rozřazení stran.
         - **Přihlášení přes Keycloak**, priority procesů a statistiky.
         - **Export do Krameria 7** s výběrem sbírky a přepisem metadat.
 
