@@ -1,9 +1,10 @@
 site_name: ProArc - uživatelská dokumentace
-site_url: https://mydomain.org/mysite
+site_url: https://proarc.cz/
 theme:
   logo: images/logo-proarc-7.svg
   favicon: images/favicon.ico
   name: material
+  custom_dir: overrides
   language: cs
   font:
     text: Roboto
@@ -20,7 +21,7 @@ theme:
       scheme: slate
       toggle:
         icon: material/brightness-4
-        name: Přenost na světlý režim
+        name: Přepnout na světlý režim
   features:
     - navigation.instant
     - navigation.instant.prefetch
@@ -43,11 +44,23 @@ extra:
     new: Nově přidáno
     old: Zastaralé
     next: Připravujeme
-copyright: Copyright &copy; 2025 Knihovna Akademie věd ČR, v. v. i.
+copyright: Copyright &copy; 2026 Knihovna Akademie věd ČR, v. v. i.
+
+# rozepsané stránky, které se zatím nezveřejňují
+exclude_docs: |
+  obecne_postupy/editace_dokumentu.md
+  obecne_postupy/identifikatory.md
+  obecne_postupy/import_dat.md
+  obecne_postupy/jak_zpracovat_dokument.md
+  obecne_postupy/popis_dokumentu.md
+  obecne_postupy/validace.md
+  obecne_postupy/zalozeni_objektu.md
+  jak_zpracovat_dokument/zvukove_dokumenty.md
 
 nav:
   - Úvod:
       - Obsah: index.md
+      - Nové funkce 2026: changelog/novinky_2026.md
       - O systému ProArc: o_proarcu.md
       - Historie projektu a financování: historie_projektu_a_financovani.md
       - Kontakt: kontakt.md
@@ -68,15 +81,30 @@ nav:
         - Vícesvazková monografie: jak_zpracovat_dokument/vicesvazkova_monografie.md
         - Periodika: jak_zpracovat_dokument/periodika.md
         - E-monografie: jak_zpracovat_dokument/e_monografie.md
-        - Vícesvazková E-monografie: jak_zpracovat_dokument/vicesvazkova_e_monografie.md
+        - Vícesvazková e-monografie: jak_zpracovat_dokument/vicesvazkova_e_monografie.md
   - Užitečné funkce:
       - Přehled užitečných funkcí: uzitecne_funkce/prehled_funkci.md
       - Popis obrazových dat:
           - Funkce označit řadu: jak_zpracovat_dokument/periodika_oznacit_radu.md
+          - Rozřazení stran do více čísel: uzitecne_funkce/rozrazeni_stran.md
       - Metadata:
         - Hromadné zakládání NDK Čísel: jak_zpracovat_dokument/hromadne_zakladani_NDK_cisel_pres_funkci_Vice.md
+        - Hromadná úprava čísel a příloh: uzitecne_funkce/hromadna_uprava_cisel.md
+        - Sbalování elementů formuláře: uzitecne_funkce/sbalovani_elementu_formulare.md
+        - Autorskoprávní metadata: uzitecne_funkce/autorskopravni_metadata_copyrightMD.md
+        - Donátor: uzitecne_funkce/donator.md
+        - Stejné PDF k více článkům: uzitecne_funkce/pdf_k_vice_clankum.md
       - Import dat:
           - Reimport dat do ProArcu: uzitecne_funkce/reimport_dat.md
+          - Software (PREMIS): uzitecne_funkce/software.md
+      - Procesy a export:
+          - Export: obecne_postupy/export.md
+          - Akce ve Správě procesů: uzitecne_funkce/akce_ve_sprave_procesu.md
+          - Odložené procesy a priority: uzitecne_funkce/odlozene_procesy_a_priority.md
+      - Správa dat:
+          - Statistiky: uzitecne_funkce/statistiky.md
+          - Hromadné mazání objektů: uzitecne_funkce/hromadne_mazani.md
+          - Převod MODS na verzi 3.8: uzitecne_funkce/prevod_mods_3_8.md
 markdown_extensions:
   - admonition
   - pymdownx.details

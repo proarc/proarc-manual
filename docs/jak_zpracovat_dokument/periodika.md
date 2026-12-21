@@ -1,8 +1,4 @@
-﻿---
-status: new
----
-
-# NDK Periodikum 
+﻿# NDK Periodikum 
 
 **Prohlédněte si krátký videonávod nebo projděte podrobný postup zpracování níže.**
 
@@ -38,7 +34,7 @@ V navigační liště úložiště klikněte na **Nový objekt**. Otevře se
 dialogové okno pro vytvoření všech typů dokumentů (modelů). Níže
 popisujeme jednotlivé modely využívané pro zpracování periodik. Než
 začnete zakládat konkrétní ročníky a čísla, je nejprve potřeba založit
-titulovou úroveň periodika, až poté následně strukturu periodika.
+titulovou úroveň periodika, až poté strukturu periodika.
 
 ### NDK Periodikum
 
@@ -48,7 +44,7 @@ Než začnete s vytvářením nového objektu periodika, doporučujeme nejprve
 ověřit, zda už periodikum v systému neexistuje. Klikněte na **Hledat** v
 horní liště (Import, Správa procesů, Hledat, Nový objekt).
 
-Pomocí **Pokročilého vyhledávání** můžete najít titul podle modelu (NDK
+Pomocí **Pokročilého hledání** můžete najít titul podle modelu (NDK
 Periodikum), názvu, identifikátoru (např. UUID, ISSN a dalších).
 Jestliže požadovaný titul nenajdete, pokračujte jeho založením.
 
@@ -74,7 +70,7 @@ Objekt lze založit dvěma způsoby:
   toto tlačítko se otevře další dialog, kde zvolíte katalog, typ
   hledaného údaje (např. název, pole 001, ISSN, čárový kód) a konkrétní dotaz.
 
-!!! tip Tip
+!!! tip "Tip"
     Periodikum hledejte podle pole `001` nebo `sysno`, dostanete nejrelevantnější výsledek.
 
 ![](./media/periodika/image4.png)
@@ -107,7 +103,7 @@ vytvoříte kliknutím na **Vytvořit a přejít do objektu** nebo jen
 obrazovku, v úložišti).
 
 Zvolíte-li variantu **Vytvořit**, nově vytvořené periodikum najdete
-z hlavní obrazovky (**Hledat** 🡪 **Pokročilé vyhledávání** nebo
+z hlavní obrazovky (**Hledat** 🡪 **Pokročilé hledání** nebo
 **Dotaz**, specifikujte model NDK Periodikum). Dvojklikem na název
 periodika se dostanete do editačního rozhraní.
 
@@ -118,7 +114,7 @@ vás opět upozorňuje na chybně vyplněná metadata:
 ![](./media/periodika/image8.png)
 
 !!! tip "Tip"
-    K vyplňování metadat využijte [Pravidla pro popis periodik](https://standardy.ndk.cz/ndk/standardy-digitalizace/ppp_perio_8.6_final_17_12_24.pdf).
+    K vyplňování metadat využijte [Pravidla pro popis periodik](https://standardy.ndk.cz/standardy-digitalizace/ppp_perio_8.7_final.pdf).
 
 Uspořádání podoken v editaci je variabilní a lze jej kdykoli upravit
 pomocí ikony vpravo na liště.
@@ -126,7 +122,7 @@ pomocí ikony vpravo na liště.
 ![](./media/periodika/image9.png)
 
 !!! tip "Tip na rozložení obrazovky"
-    Tabulka (případně Strom), Popisná metadata Obrázek.
+    Tabulka (případně Strom), Popisná metadata, Obrázek.
 
 ![](./media/periodika/image10.png)
 
@@ -138,7 +134,7 @@ existuje v digitální knihovně. V tomto případě lze vytvořit nový objekt
 s již existujícím UUID.
 
 V horní liště klikněte na **Nový objekt**, z roletky vyberte model **NDK
-Periodikum**. Zaškrtněte možnost **Vlastní PID**. Dialogové okno se
+Periodikum**. Zaškrtněte možnost **Vlastní pid**. Dialogové okno se
 rozšíří o jeden řádek (PID), kam můžete vložit již existující UUID
 (např. z digitální knihovny) ve tvaru uuid:... PID nesmí být přidělen
 jinému objektu v instanci. Díky tomuto kroku se vám nově zakládané
@@ -191,7 +187,7 @@ možnosti:
 
 ![](./media/periodika/image16.png)
 
-V případě, že se rozhodnote použít funkci změny pozice, po jejím zvolení
+V případě, že se rozhodnete použít funkci změny pozice, po jejím zvolení
 se zobrazí dialog, kde do pole **Pozice** zadáte číslo určující pozici,
 kam se má objekt přesunout (v ukázce v rozmezí 1-4, protože máme
 založeny 4 ročníky) a potvrdit kliknutím na **Přesunout**.
@@ -231,13 +227,13 @@ dvojklikem na jeho název. Poté lze založit nové číslo pomocí ikony
 
 Pro rychlý přesun mezi objekty využijte šipky:
 
-↑ (na nadřazený objekt), ↓ (na podřazený objekt), ← (na předchozí
+↑ (na nadřazený objekt), ↓ (na podřízený objekt), ← (na předchozí
 objekt), → (na následující objekt).
 
 ![](./media/periodika/image21.png)
 
 !!! tip "Tip"
-    K hromadnému zakládání čísel (výtisků) v rámci periodika můžete využít [funkci "Více"](./hromadne_zakladani_NDK_cisel_pres_funkci_Vice.md).
+    K hromadnému zakládání čísel (výtisků) v rámci periodika můžete využít [funkci "Více"](./hromadne_zakladani_NDK_cisel_pres_funkci_Vice.md). Údaje u více hotových čísel najednou změníte [hromadnou úpravou](../uzitecne_funkce/hromadna_uprava_cisel.md).
 
 ## Načtení dat 
 
@@ -273,6 +269,8 @@ připravena. Výběr zařízení je pro většinu modelů povinný. Tlačítko
 Funkce **Generovat index stránek** je ve výchozím stavu zapnutá.
 Zajišťuje automatické přiřazení indexů stránkám již během načítání.
 
+Ostatní volby, například **Software** a **Generovat typ strany normální**, popisuje stránka [Import a Správa procesů](../zakladni_prehled/03_import.md).
+
 Ikona ![](./media/periodika/image23.png) slouží k opětovnému načtení
 dávky. Při novém načtení ProArc automaticky smaže pomocné soubory, které
 při předchozím importu vytvořil.
@@ -284,9 +282,9 @@ zobrazí dialogové okno s průběhem importu. Toto okno můžete **Zavřít**
 
 ![](./media/periodika/image24.png){.bordered}
 
-Aktuální stav importu můžete sledovat ve **Správě importních procesů**.
+Aktuální stav importu můžete sledovat ve **Správě procesů**.
 V případě souběžného spuštění více dávek budete automaticky přesměrováni
-do **Správy importních procesů**. Zde klikněte na možnost **Zobrazit
+do **Správy procesů**. Zde klikněte na možnost **Zobrazit
 frontu načítání**.
 
 ![](./media/periodika/image25.png){.bordered}
@@ -338,7 +336,8 @@ V případě, že máte čísla svázaná dohromady do jednoho svazku, je dobré
 si načíst celý svazek, ten očíslovat, opaginovat, doporučujeme také
 popsat typ strany Titulní strana (titlepage), pro snadnější orientaci
 při rozřazování do čísel, a všechny popsané skeny nejlépe uložit do
-prvního čísla.
+prvního čísla. Do dalších čísel je pak rozdělíte funkcí
+[Rozřadit strany](../uzitecne_funkce/rozrazeni_stran.md).
 
 Pokud změníte popis u konkrétní strany, změna se uloží po stisknutí
 klávesy **ENTER**. Kurzor se poté automaticky přesune na další stranu.
@@ -395,7 +394,12 @@ Případně šipkou nahoru (**Přejít na nadřazený objekt**):
 
 Pokud byla všechna čísla naskenována do jednoho souboru (např. kvůli
 svázání v rámci ročníku), je třeba jednotlivé skeny **přesunout ke
-správnému číslu nebo ročníku**. Postup přesunu je následující:
+správnému číslu nebo ročníku**.
+
+!!! tip "Celý ročník najednou"
+    Strany celého ročníku rozdělíte do čísel jedním krokem funkcí [Rozřadit strany](../uzitecne_funkce/rozrazeni_stran.md). Postup níže použijte, když přesouváte jen několik stran.
+
+Postup ručního přesunu je následující:
 
 1.  V úložišti vyhledejte titul, ke kterému jsou skeny připojeny.
 
@@ -443,14 +447,15 @@ přesunu to vypadá takto:
 
 Tímto způsobem skeny rozřadíte do jednotlivých (předem založených)
 čísel. Po rozřazení a přesunutí všech skenů do jednotlivých čísel je
-ještě potřeba každé číslo zreindexovat pomocí **Reindexovat** na horní
-liště:
+ještě potřeba strany přeindexovat pomocí ikony **Reindexovat** na horní
+liště. Můžete to udělat u každého čísla zvlášť, nebo najednou pro celý
+ročník:
 
 ![](./media/periodika/image37.png)
 
 Po kliknutí na tlačítko se zobrazí dialog, ve kterém stačí potvrdit akci
 kliknutím na **Ano** - tím potvrdíte, že chcete reindexovat všechny
-strany daného čísla.
+strany.
 
 ![](./media/periodika/image38.png){width=400}
 
@@ -467,8 +472,8 @@ objektu (pod ikonou tří teček),
 
 ![](./media/periodika/image39.png)
 
-nebo ze základního okna úložiště klinknutím na tlačítko **URN:NBN**.
-Objekt, který se bude exportovat je vždy podbarvený (v ukázce výtisk
+nebo ze základního okna úložiště kliknutím na tlačítko **URN:NBN**.
+Objekt, který se bude exportovat, je vždy podbarvený (v ukázce výtisk
 1/2017):
 
 ![](./media/periodika/image40.png)
@@ -477,8 +482,8 @@ Po stisknutí tlačítka se zobrazí dialogové okno, ve kterém vyberte v
 roletce registrátora. Nejčastěji bude k dispozici jeden, ale můžete jich
 mít více, výběr závisí na konfiguraci systému.
 
-Po úspěšné registraci dostanete zpětnou vazbu od Resolveru a
-identifikátor je automaticky zapsáno do metadat jako platný.
+Po úspěšné registraci dostanete zpětnou vazbu od resolveru a
+identifikátor je automaticky zapsán do metadat jako platný.
 
 ## Export dokumentu
 
@@ -502,3 +507,5 @@ nakonfigurována.
 Cílové umístění exportu zvolte v dialogovém okně pomocí roletky.
 
 ![](./media/periodika/image41.png){width=500}
+
+Všechny typy exportu, výběr licence a sbírky i přepis metadat popisuje stránka [Export](../obecne_postupy/export.md).

@@ -5,7 +5,8 @@
   --md-accent-fg-color: #5689da;
 }
 
-.center {
+.center,
+.centered {
   display: block;
   margin-left: auto;
   margin-right: auto;
@@ -17,4 +18,47 @@
 
 .md-button {
   padding: .425em 1em !important;
+}
+
+.novinky-banner {
+  margin: 1.5em 0;
+  padding: 1em 1.4em;
+  border-left: .3rem solid var(--md-primary-fg-color);
+  border-radius: .2rem;
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 12%, transparent);
+}
+
+.md-typeset .novinky-banner__title {
+  margin-top: 0;
+  font-size: 1.25em;
+  font-weight: 700;
+}
+
+.md-typeset .novinky-banner__note {
+  margin-bottom: 0;
+  font-size: .85em;
+  color: var(--md-default-fg-color--light);
+}
+
+.logo {
+  display: inline-block;
+  line-height: 0;
+  transition: opacity .3s;
+}
+
+.logo:hover {
+  opacity: .6;
+}
+
+.paticka-loga {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin-bottom: .8rem;
+}
+
+[data-md-color-scheme="slate"] .logo--barevne {
+  padding: .8rem;
+  border-radius: .2rem;
+  background-color: #fff;
 }

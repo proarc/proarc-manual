@@ -4,24 +4,20 @@ ProArc je open-source systém pro tvorbu popisných, technických a administrati
 
 Podporuje [standardy Národní digitální knihovny (NDK)](https://standardy.ndk.cz/) a produkuje data kompatibilní se systémem [Kramerius](https://system-kramerius.cz/).
 
-??? info "Nové verze ProArcu a jejich funkce"
+<div class="novinky-banner" markdown>
 
-    === "4.3.4"
+<p class="novinky-banner__title">Nové funkce v ProArcu vyvinuté v roce 2026</p>
 
-        - **Implementace nových Definic metadatových formátů (DMF)** se zaměřením na elektronické publikace.
-        - **Optimalizace uživatelské práce a rozhraní** pro rychlejší paginaci, přehlednější správu importů a flexibilnější práci s uživatelskými rolemi.
-        - **Optimalizace interních procesů** a rozšíření možností hromadných operací nad daty.
+- **Podpora standardů NDK zveřejněných v roce 2025** a formátu MODS 3.8
+- **Rychlejší práce s periodiky**: zakládání čísel, hromadná úprava a rozřazení stran
+- **Přihlášení přes Keycloak**, priority procesů a statistiky
+- **Export do Krameria 7** s výběrem sbírky a přepisem metadat
 
-        [:octicons-arrow-right-24: Zobrazit přehled hlavních změn](./changelog/v43x.md)
+[Zobrazit všechny novinky :octicons-arrow-right-24:](./changelog/novinky_2026.md){ .md-button }
 
-    === "5.0.3"
-            
-        - **Zahrnuje úpravy [z předchozích verzí](./changelog/v43x.md)**
-        - **Navíc obsahuje upgrade softwarových komponent**:
-            - modernizaci softwarového jádra (přechod na Javu 21), 
-            - kontejnerizaci aplikace (Docker).
+<p class="novinky-banner__note">Vývoj podpořilo Ministerstvo kultury ČR z programu VISK&nbsp;1.</p>
 
-        [:octicons-arrow-right-24: Zobrazit přehled hlavních změn](./changelog/v50x.md)
+</div>
 
 ## Kde začít?
 
@@ -74,6 +70,6 @@ Podporuje [standardy Národní digitální knihovny (NDK)](https://standardy.ndk
 
     Máte zájem o setkání uživatelů ProArcu s prostorem pro diskusi a sdílení zkušeností? Napište nám téma, kterému by se měla věnovat pozornost.
 
-    [:octicons-arrow-right-24: Narhnout téma](https://forms.gle/1Tkk3zjR5UfjwBE3A)
+    [:octicons-arrow-right-24: Navrhnout téma](https://forms.gle/1Tkk3zjR5UfjwBE3A)
 
 </div>

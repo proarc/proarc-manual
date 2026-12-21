@@ -1,10 +1,13 @@
-# NDK Vícedílná monografie
+# NDK Vícesvazek
 
-Vícedílná monografie by se dala ve zkratce definovat tím, že musí
-obsahovat dvě úrovně popisu: titul vícedílné monografie a více
+Vícesvazková monografie by se dala ve zkratce definovat tím, že musí
+obsahovat dvě úrovně popisu: titul vícesvazkové monografie a více
 jednotlivých svazků (dílů).
 
-Aby bylo možné titul zpracovat jako vícedílnou monografii podle
+!!! note "Změna názvu modelu"
+    Model **NDK Vícesvazek** se dříve jmenoval NDK Vícedílná monografie. Kromě knih v něm zpracujete i vícesvazkové **mapy, grafiky a hudebniny**. Druh dokumentu určuje pole **Typ zdroje**.
+
+Aby bylo možné titul zpracovat jako vícesvazkovou monografii podle
 standardů NDK, musí katalogizační záznam obsahovat přesně definovanou
 kombinaci hodnot v polích MARC21.  
 Pouhá přítomnost číslování v poli `245`
@@ -14,7 +17,7 @@ monografii), `LDR/19 =   "a"` (označuje vícedílný dokument).
 ## Vytvoření digitálního dokumentu (objektu)
 
 V systému ProArc je tedy potřeba nejprve založit titulový objekt
-vícedílné monografie (hlavní úroveň), pod něj přidat jednotlivé svazky
+vícesvazkové monografie (hlavní úroveň) a pod něj přidat jednotlivé svazky
 jako podřízené objekty (dílčí úrovně). Tyto úrovně odpovídají logickému
 členění publikace a musí být zohledněny při importu, popisu i následném
 exportu.
@@ -24,14 +27,14 @@ se dialogové okno určené pro zakládání všech typů dokumentů (modelů).
 
 ![](./media/vicesvazkova_monografie/image1.png)
 
-Z roletky modelů vyberte typ objektu model **NDK Vícedílná monografie**
+Z roletky modelů vyberte typ objektu model **NDK Vícesvazek**
 - ten představuje **titulovou úroveň** celé monografie. Tato úroveň
 bude nadřazená jednotlivým svazkům (dílům), které přidáte následně.
 
 !!! tip "Tip"
     Doporučujeme využít **funkci pro načtení metadat z katalogu** - tím se předejde ručnímu vyplňování a zajistí se správné naplnění povinných polí podle standardů NDK.
 
-![](./media/vicesvazkova_monografie/image2.png){width=600}
+![](./media/vicesvazkova_monografie/image2.png){width=600 .bordered}
 
 Nejprve zvolte katalog a kritérium vyhledávání (např. **signatura**,
 **ISBN**, **číslo ČNB** apod.). Zadejte hledaný výraz a potvrďte
@@ -56,8 +59,9 @@ Zvolte jednu z možností:
   později dvojklikem z hlavní obrazovky.
 
 Systém automaticky kontroluje povinná pole. Pokud některé pole označené
-jako povinné - **M (Mandatory)** chybí, objekt se neuloží. Chybějící
-položky se zvýrazní červeně.
+jako povinné - **M (Mandatory)** chybí, zvýrazní se červeně a ProArc se při
+ukládání zeptá, zda chcete objekt přesto uložit. Chybějící údaje můžete
+doplnit později, před exportem ale musí být vyplněné.
 
 ![](./media/vicesvazkova_monografie/image5.png){width=400}
 
@@ -71,7 +75,7 @@ Uspořádání panelů upravíte pomocí ikony v pravém horním rohu.
 
 ![](./media/vicesvazkova_monografie/image6.png)
 
-Pro práci s vícedílnou monografií doporučujeme rozložení, ve kterém
+Pro práci s vícesvazkovou monografií doporučujeme rozložení, ve kterém
 vpravo vidíte **Stromovou strukturu** dokumentu (hlavní titul a
 podřízené části), uprostřed **Popisná metadata** a vlevo máte zobrazení
 **Tabulky**:
@@ -85,13 +89,13 @@ svazek (díl) monografie.
 
 Opět se otevře dialogové okno shodné pro zakládání všech modelů (typů
 dokumentů). Výběr modelu je přednastaven na ten, u něhož se předpokládá,
-že sem patří (v případě NDK Vícedílné monografie je to **Svazek
-Vícedílné monografie**).
+že sem patří (v případě NDK Vícesvazku je to **NDK Svazek
+Vícesvazku**).
 
 Zvolte **pozici**, kam se nový objekt ve struktuře vloží: **Na konec**,
 nebo **Za vybraný** (nový svazek se vloží za aktuálně označený).
 
-![](./media/vicesvazkova_monografie/image9.png){width=600}
+![](./media/vicesvazkova_monografie/image9.png){width=600 .bordered}
 
 Opět si můžete vybrat mezi:
 
@@ -109,7 +113,7 @@ známo.
 ![](./media/vicesvazkova_monografie/image10.png){width=600}
 
 Vpravo vidíte **Strom** - stromovou strukturu zakládaného objektu,
-prozatím je vytvořen pouze první svazek vícedílky:
+prozatím je vytvořen pouze první svazek:
 
 ![](./media/vicesvazkova_monografie/image11.png)
 
@@ -132,6 +136,28 @@ kliknutím na **Přesunout**. Následně změnu **uložte**.
 
 ![](./media/vicesvazkova_monografie/image13.png)
 
+## Mapy, grafiky a hudebniny ve více svazcích
+
+Postup je stejný jako u vícesvazkové monografie, jen navíc nastavíte typ zdroje:
+
+1. Založte titul jako **NDK Vícesvazek** a pod něj svazky jako **NDK Svazek Vícesvazku**.
+2. V popisných metadatech titulu vyberte v poli **Typ zdroje** druh dokumentu: `Text`, `Kartografický`, `Statický obraz`, nebo `Notovaná hudba`.
+3. Nový svazek typ zdroje převezme z titulu. U svazků založených dřív nebo načtených z katalogu ho zkontrolujte.
+4. Změny uložte.
+
+![](./media/vicesvazkova_monografie/image41.png){.bordered}
+
+!!! warning "Upozornění"
+    Pokud typ zdroje u svazku chybí, ProArc při uložení doplní `Text`.
+
+Jednosvazkové dokumenty dál zakládejte jako **NDK Kartografický dokument**, **NDK Grafika** nebo **NDK Hudebnina**.
+
+### Vyhledání podle typu zdroje
+
+V **Hledat → Pokročilé hledání** vyberte v poli **Typ zdroje** požadovaný druh a klikněte na **Vyhledat**. Filtr se zobrazí, když máte v poli **Model** zvoleno `Vše`, `NDK Vícesvazek` nebo `NDK Svazek Vícesvazku`.
+
+![](./media/vicesvazkova_monografie/image42.png){.bordered}
+
 ## Načtení dat
 
 Každý uživatel má v systému ProArc přiřazen pracovní adresář. O jeho
@@ -139,12 +165,12 @@ namapování informuje administrátor.
 
 Do importního adresáře je třeba připravit následující soubory: skeny
 dokumentu ve formátu **TIFF**, k nim příslušné **OCR soubory** ve
-formátu **TXT** a a **ALTO soubory** ve formátu **XML**.
+formátu **TXT** a **ALTO soubory** ve formátu **XML**.
 
 !!! warning "Upozornění"
     Pro modely NDK není možné importovat TIFF soubory bez odpovídajících OCR a ALTO dat.
 
-Postup načtení dat je následovný: V levé části horní navigační lišty
+Postup načtení dat je následující: V levé části horní navigační lišty
 klikněte na tlačítko **Import**, tím otevřete importní obrazovku.
 
 ![](./media/vicesvazkova_monografie/image14.png)
@@ -164,6 +190,8 @@ Nastavte další volby importu:
 - **Generovat index stránek:** Funkce je ve výchozím stavu aktivní.
   Stránky budou při importu automaticky očíslovány.
 
+- Volby **Software** a **Generovat typ strany normální**: popisuje stránka [Import a Správa procesů](../zakladni_prehled/03_import.md).
+
 - Ikona obnova načítání (šipka) slouží k opětovnému načtení již
   zpracované dávky. Před opětovným načtením je nutné odstranit pomocné
   soubory vytvořené v importním adresáři - tato funkce je automaticky
@@ -177,8 +205,7 @@ pozadí. Stav lze průběžně sledovat v sekci **Správa procesů**.
 
 Průběh načítání více dávek: K importu lze označit a načíst **více dávek
 najednou** - dávky se následně řadí do fronty a zpracovávají se
-postupně. Pro sledování stavu přejděte rovnou do Správy importních
-procesů a klikněte na **Zobrazit frontu načítání**.
+postupně. Pro sledování stavu přejděte rovnou do **Správy procesů** a klikněte na **Zobrazit frontu načítání**.
 
 ![](./media/vicesvazkova_monografie/image16.png){width=400}
 
@@ -212,7 +239,7 @@ nebo s řádkovým zobrazením:
 
 ![](./media/vicesvazkova_monografie/image21.png)
 
-Oboje možnosti zobrazení lze podle potřeby přepínat na liště.
+Obě možnosti zobrazení lze podle potřeby přepínat na liště.
 
 Po úpravě popisu konkrétní strany potvrďte změnu klávesou **ENTER** -
 automaticky se přesunete na následující stranu.
@@ -244,15 +271,14 @@ Po opravě chyb a úspěšné validaci pokračujte opět tlačítkem
 **Pokračovat**, čímž otevřete obrazovku pro výběr **nadřazeného
 objektu** (titulu), ke kterému patří importované a popsané strany.
 
-Při výběru nadřazeného objektu (titulu) je dobé zúžit výběr zadáním
+Při výběru nadřazeného objektu (titulu) je dobré zúžit výběr zadáním
 modelu a třeba části názvu titulu. V horní části okna se zobrazí seznam
 odpovídajících titulů, ze kterého vyberte cílový objekt a potvrďte volbu
 **Uložit**.
 
 ![](./media/vicesvazkova_monografie/image25.png)
 
-Poté je třeba je ještě kliknout na **Ano** odsouhlasit potvrzující
-dialog:
+Poté ještě kliknutím na **Ano** odsouhlaste potvrzující dialog:
 
 ![](./media/vicesvazkova_monografie/image26.png)
 
@@ -297,7 +323,7 @@ liště editoru, případně využít „šipky" **Přejít na nadřazený objek
 
 ## Přesunutí skenů do jiného objektu
 
-Pokud byly všechny díly vícedílné monografie (např. 2 svazky)
+Pokud byly všechny díly vícesvazkové monografie (např. 2 svazky)
 naskenovány do jednoho souboru, např. kvůli společnému svázání, je nutné
 přesunout skeny do odpovídajících svazků.
 
@@ -324,7 +350,7 @@ přesunu budou podbarvené pro snadnější kontrolu.
 V zobrazeném dialogovém okně zkontrolujte zvolený cíl. Pro kontrolu je
 nad tlačítky Zrušit vazbu a Přesunout i slovně název svazku, do něhož se
 budou skeny přesunovat. Klikněte na tlačítko **Přesunout**, tím dojde k
-přesunu vybraných skenů do cílového svazku vícedílné monografie.
+přesunu vybraných skenů do cílového svazku vícesvazkové monografie.
 
 ![](./media/vicesvazkova_monografie/image34.png)
 
@@ -336,8 +362,8 @@ objektu?" Potvrďte kliknutím na **Ano**.
 
 ## Přidělení URN:NBN
 
-Abychom mohli zpracovaný dokument exportovat pro zveřejnění v Digitální
-knihovně (DK) nebo pro archivaci, je nutné mu přidělit URN:NBN.
+Abychom mohli zpracovaný dokument exportovat pro zveřejnění v digitální
+knihovně (Kramerius) nebo pro archivaci, je nutné mu přidělit URN:NBN.
 
 URN:NBN můžete přidělit dvěma způsoby:
 
@@ -354,7 +380,7 @@ horizontálních podoken.
 
 Po stisknutí tlačítka se zobrazí dialogové okno. V rozbalovacím seznamu
 zvolte registrátora. Většinou bude dostupný pouze jeden. Po potvrzení
-požadavku proběhne komunikace se službou Resolveru.
+požadavku proběhne komunikace s resolverem.
 
 Přidělené URN:NBN se automaticky zapíše do metadat mezi platné
 identifikátory dokumentu.
@@ -372,7 +398,7 @@ hlášení.
 
 ## Export dokumentu
 
-Funkce **Export** je dostupná (obdobně jako export URN:NBN) přímo v
+Funkce **Export** je dostupná (obdobně jako přidělení URN:NBN) přímo v
 **editačním režimu objektu** - pod ikonou **tří teček**, nebo **v
 základním okně úložiště**.
 
@@ -390,3 +416,5 @@ nakonfigurována.
 Cílové umístění exportu zvolte v dialogovém okně pomocí roletky.
 
 ![](./media/vicesvazkova_monografie/image40.png){width=500}
+
+Všechny typy exportu, výběr licence a sbírky i přepis metadat popisuje stránka [Export](../obecne_postupy/export.md).

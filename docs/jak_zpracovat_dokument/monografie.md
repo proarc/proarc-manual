@@ -20,7 +20,7 @@ spadají mimo jiné také hudebniny (notové zápisy) a kartografické
 dokumenty.
 
 Podle [standardů Národní digitální knihovny
-(NDK)](https://standardy.ndk.cz/ndk/standardy-digitalizace/DMF_monografie_2.2_final_17_12_24.pdf)
+(NDK)](https://standardy.ndk.cz/standardy-digitalizace/DMF_monografie_2.3_final.pdf)
 je tento model definován jako výhradně jednosvazkové dílo.
 
 ## Vytvoření digitálního dokumentu (objektu)
@@ -39,13 +39,13 @@ vytvořit. K dispozici jsou modely odpovídající standardům NDK, včetně
 typů, které zatím nemají detailní specifikaci (např. modely STT, kroniky
 aj.).
 
-**Vlastní PID** - Tato možnost slouží v případech, kdy je potřeba
+**Vlastní pid** - Tato možnost slouží v případech, kdy je potřeba
 doplnit nebo opravit dokument, který není v systému ProArc, ale již
-existuje v Digitální knihovně.
+existuje v digitální knihovně.
 
 Nové objekty se standardně zakládají stažením dat z katalogu. V
-roletkách tohoto dialogu vyberete zdrojový katalog, údaj, podle, kterého
-chcete záznam vyhledat a odpovídající hodnotu (již konkrétní název, ISBN
+roletkách tohoto dialogu vyberete zdrojový katalog, údaj, podle kterého
+chcete záznam vyhledat, a odpovídající hodnotu (již konkrétní název, ISBN
 aj.) a zvolte **Vyhledat**.
 
 ![](./media/monografie/image3.png)
@@ -61,7 +61,9 @@ Pro uložení objektu použijte možnost **Vytvořit a přejít do objektu**
 
 Systém automaticky kontroluje vyplnění povinných polí podle standardů
 NDK. Pokud některé pole označené jako **M (Mandatory)** není vyplněno,
-uložení nebude umožněno a chybná pole budou zvýrazněna červeně.
+zvýrazní se červeně a ProArc se při ukládání zeptá, zda chcete objekt
+přesto uložit. Chybějící údaje můžete doplnit později, před exportem ale
+musí být vyplněné.
 
 ![](./media/monografie/image5.png){width=400 .bordered}
 
@@ -74,7 +76,7 @@ uložení nebude umožněno a chybná pole budou zvýrazněna červeně.
 
 !!! tip "Tip" 
   
-    K vyplňování metadat můžete využít [Pravidla pro popis monografií](https://standardy.ndk.cz/ndk/standardy-digitalizace/ppp_mono_2.3_final_17_12_24.pdf).
+    K vyplňování metadat můžete využít [Pravidla pro popis monografií](https://standardy.ndk.cz/standardy-digitalizace/ppp_mono_2.4_final.pdf).
 
 Po úspěšném uložení a případné opravě budete přesměrováni následovně:
 
@@ -136,6 +138,8 @@ povinný. Tlačítko **Načíst** se aktivuje až po jeho zvolení.
 Funkce **Generovat index stránek** je ve výchozím stavu zapnutá.
 Zajišťuje automatické přiřazení indexů stránkám již během načítání.
 
+Ostatní volby, například **Software** a **Generovat typ strany normální**, popisuje stránka [Import a Správa procesů](../zakladni_prehled/03_import.md).
+
 Ikona ![](./media/monografie/image10.png) slouží k opětovnému
 načtení dávky, např. v případě vadného souboru. Před novým načtením
 ProArc automaticky smaže pomocné soubory, které při předchozím importu
@@ -150,9 +154,9 @@ probíhat na pozadí.
 
 ![](./media/monografie/image11.png){.center .bordered}
 
-Aktuální stav importu můžete sledovat ve **Správě importních procesů**.
+Aktuální stav importu můžete sledovat ve **Správě procesů**.
 V případě souběžného spuštění více dávek budete automaticky přesměrováni
-do **Správy importních procesů**. Zde klikněte na možnost **Zobrazit
+do **Správy procesů**. Zde klikněte na možnost **Zobrazit
 frontu načítání**.
 
 ![](./media/monografie/image12.png){.center .bordered}
@@ -170,7 +174,7 @@ zpřístupní tlačítka:
 - **Načíst znovu** - pro opětovný import dávky,
 - **Pokračovat** - pro zahájení dalšího zpracování.
 
-> ![](./media/monografie/image14.png)
+![](./media/monografie/image14.png)
 
 ## Popis obrazových dat (paginace)
 
@@ -247,7 +251,7 @@ kliknutím na název titulu v horní liště editoru:
 
 ## Přidělení URN:NBN
 
-Aby bylo možné zpracovanou dávku exportovat pro zveřejnění v Digitální
+Aby bylo možné zpracovanou dávku exportovat pro zveřejnění v digitální
 knihovně (Kramerius) nebo pro archivaci, je nutné přidělit URN:NBN.
 
 1\. URN:NBN lze přidělit přímo v editoru úložiště. Funkce je dostupná na
@@ -302,3 +306,5 @@ nakonfigurována.
 Cílové umístění exportu zvolte v dialogovém okně pomocí roletky.
 
 ![](./media/monografie/image27.png){width=550}
+
+Všechny typy exportu, výběr licence a sbírky i přepis metadat popisuje stránka [Export](../obecne_postupy/export.md).

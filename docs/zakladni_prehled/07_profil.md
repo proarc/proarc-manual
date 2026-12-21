@@ -29,25 +29,34 @@ V lokálním nastavení můžete nastavit **preferované typy stran**,
 **jazyk** a **identifikátory**, které se poté zobrazují na začátku
 výběrových seznamů ve formulářích.
 
-![](./media/07_profil/image4.png){width=350 .center .bordered}
-
-
+![Preferované hodnoty v lokálním nastavení](./media/07_profil/image4.png){width=500 .center .bordered}
 
 Po kliknutí na **Upravit** se zobrazí seznam všech dostupných hodnot
 (např. typy stran). Vybrané hodnoty se po uložení přesunou na začátek
 seznamu.
 
 Ve formuláři (např. NDK strany) se preferované hodnoty zobrazí stejně v
-horní části seznamu, ještě nad abecedním pořadí:
+horní části seznamu, ještě nad abecedním pořadím:
 
-![Obsah obrázku text, snímek obrazovky, Písmo, dokument Obsah generovaný
-pomocí AI může být
-nesprávný.](./media/07_profil/image5.png){width=300 .center .bordered}
+![Výběr preferovaných typů stran](./media/07_profil/image5.png){width=300 .center .bordered}
 
 V seznamu hodnot ve formuláři NDK strany pak je k dispozici stejně
 uspořádaný seznam:
 
 ![](./media/07_profil/image6.png){width=250 .center .bordered}
+
+### Preferované katalogy
+
+Katalogy, ze kterých čerpáte nejčastěji, si můžete posunout na začátek nabídky. V části **Preferované katalogy** klikněte na **Upravit**, zaškrtněte je a uložte.
+
+![](./media/07_profil/image21.png){.bordered}
+
+Vybrané katalogy se pak zobrazí jako první při načtení dat z katalogu, a to při zakládání objektu i záměru ve Workflow. První z nich je rovnou předvybraný.
+
+![](./media/07_profil/image22.png){.bordered}
+
+!!! note "Pořadí nejde měnit"
+    Když zaškrtnete více katalogů, jejich vzájemné pořadí určuje ProArc. Pokud chcete mít určitý katalog vždy předvybraný, zaškrtněte jen ten. Vyhledávání autorit se nastavení netýká.
 
 ### Rozbalení formuláře
 
@@ -76,7 +85,11 @@ je prázdné:
 
 ![](./media/07_profil/image9.png)
 
-### Zvýraznění ohraničení formuláře
+### Vzhled formuláře
+
+Vzhled ovlivňují dvě volby: **Zvýraznit ohraničení formuláře** a
+**Ohraničit pole formuláře**. Druhá z nich orámuje i jednotlivá vstupní
+pole.
 
 Standardně nejsou rámečky jednotlivých polí zvýrazněné a jejich barva je
 světle šedá.
@@ -86,9 +99,7 @@ světle šedá.
 Po zapnutí zvýraznění jsou rámečky výraznější, což usnadňuje orientaci
 ve formuláři při práci s větším množstvím dat.
 
-![Obsah obrázku text, číslo, Písmo, snímek obrazovky Obsah generovaný
-pomocí AI může být
-nesprávný.](./media/07_profil/image11.png)
+![Formulář se zvýrazněnými rámečky](./media/07_profil/image11.png)
 
 ### Defaultně rozbalovat objekty
 
@@ -97,12 +108,11 @@ automaticky nejnižší úroveň stromové struktury (např. strany u
 dokumentů). Pro zobrazení musíte kliknout na „zobáček" nebo použít
 funkci **Rozbalit**.
 
-Zapnutím tohoto nastavení zrychlíte práci, zejména u rozsáhlých
-dokumentů nebo při nižším výkonu systému.
+Vypnutím tohoto nastavení zrychlíte práci, zejména u rozsáhlých
+dokumentů nebo při nižším výkonu systému. Strany se pak načtou, až když
+je potřebujete.
 
-![Obsah obrázku text, snímek obrazovky, Písmo, číslo Obsah generovaný
-pomocí AI může být
-nesprávný.](./media/07_profil/image12.png){width=400}
+![Strom se sbalenými objekty a tlačítko Rozbalit](./media/07_profil/image12.png){width=400}
 
 Ve výchozím stavu je toto rozbalování aktivní, v úložišti je pak
 zobrazena i nejnižší úroveň struktury včetně stran.
@@ -120,17 +130,22 @@ Způsob nastavení sloupců je stejný pro následující přehledové obrazovky
 
 - Hledat (strom) = dolní okno úložiště
 
-- Editace v importu
+- Editace v úložišti
+
+- Editace v importu
 
 - Správa procesů
 
 - Správa procesů (fronta načítání)
 
-![](./media/07_profil/image14.png)
+- Označit řadu (zdroj) a Označit řadu (cíl)
+
+![Výběr sloupců pro úložiště](./media/07_profil/image14.png)
+
+![Výběr sloupců pro editaci a správu procesů](./media/07_profil/image24.png)
 
 Pro jednotlivé obrazovky je v nastavení seznam všech polí (sloupců),
-která jsou v ní k dispozici, standardně jsou všechna označena jako
-zobrazovaná.
+která jsou v ní k dispozici. Zobrazují se ta, která jsou zaškrtnutá.
 
 Pro změnu nastavení konkrétní obrazovky označte jen ta pole, která
 chcete zobrazovat a uložte. Pokud chcete upravit i pořadí sloupců,
@@ -149,6 +164,7 @@ je dostupná na liště pod ikonou **tří teček**.
 Dolní okno úložiště:
 
 ![](./media/07_profil/image17.png)
+
 Editace v úložišti:
 
 ![](./media/07_profil/image18.png)
@@ -157,14 +173,27 @@ Editace v importu:
 
 ![](./media/07_profil/image19.png)
 
-## Nastavení - Osobní nastavení
+### Obnovení výchozího nastavení
+
+Tlačítko **Resetovat nastavení** vrátí výchozí sloupce v dané části.
+Odkaz **Resetovat všechna lokální nastavení** vpravo nahoře vrátí do
+výchozího stavu celé lokální nastavení.
+
+## Osobní nastavení
 
 V sekci **Osobní nastavení** můžete upravit pouze ty hodnoty, které jsou
-v polích otevřených pro editaci, jsou to jméno, příjmení a heslo.
+v polích otevřených pro editaci. Heslo si změní každý, jméno a příjmení
+jen uživatel s oprávněním upravovat uživatele.
 
 Tlačítko **Uložit** se aktivuje pouze po změně některého z údajů.
 
-Uživatelé s rolí user mohou změnit heslo pouze zde (nikoli v
-Administraci, která pro ně není přístupná).
+Heslo změníte tlačítkem **Změnit heslo**. Pokud se přihlašujete přes
+Keycloak, ProArc vás přesměruje na změnu hesla tam.
 
-![](./media/07_profil/image20.png)
+![Osobní nastavení](./media/07_profil/image20.png)
+
+### Moje oprávnění
+
+Pod svým jménem vidíte, které funkce smíte v ProArcu používat. Seznam je jen pro čtení, oprávnění mění správce v **Administraci**.
+
+![Přehled vlastních oprávnění](./media/07_profil/image23.png)

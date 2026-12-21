@@ -1,0 +1,22 @@
+{#- Upravená šablona Material for MkDocs: loga Knihovny AV ČR a Ministerstva kultury v patičce -#}
+<div class="md-copyright">
+  <div class="paticka-loga">
+    <a class="logo" href="https://lib.cas.cz" target="_blank" rel="noopener">
+      <img src="{{ 'images/logo-knav-bile.svg' | url }}" alt="Knihovna Akademie věd ČR" width="60" height="80">
+    </a>
+    <a class="logo" href="https://www.mk.gov.cz" target="_blank" rel="noopener">
+      <img src="{{ 'images/logo-mk-bile.svg' | url }}" alt="Ministerstvo kultury" width="140" height="80">
+    </a>
+  </div>
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>
