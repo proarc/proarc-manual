@@ -122,7 +122,7 @@ Výběr modelu je přednastaven na **NDK Svazek Vícedílné eMonografie**.
 !!! tip "Tip" 
     Doporučujeme využít možnost **Načíst metadata z katalogu**, kterou najdete v levém dolním rohu dialogového okna.
 
-![Místo zakládání a ikona pro načtení metadat z katalogu](./media/vicesvazkova_e_monografie/image10.png)
+![Nový objekt s modelem NDK Svazek Vícedílné eMonografie](./media/vicesvazkova_e_monografie/image10.png){width=600 .bordered}
 
 Postup:
 

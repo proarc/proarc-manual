@@ -23,7 +23,7 @@ dokumentů](../jak_zpracovat_dokument/typy_dokumentu.md).
 Zobrazené údaje (sloupce) se mohou lišit podle individuálního nastavení
 [vašeho profilu](../zakladni_prehled/07_profil.md).
 
-![Obrazovka úložiště se dvěma podokny](./media/02_uloziste/image1.png)
+[![Obrazovka úložiště se dvěma podokny](./media/02_uloziste/image1.png)](./media/02_uloziste/image1.png){ target=_blank title="Zobrazit v plné velikosti" }
 
 ## Hledání v úložišti
 
