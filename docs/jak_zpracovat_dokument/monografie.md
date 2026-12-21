@@ -302,3 +302,5 @@ nakonfigurována.
 Cílové umístění exportu zvolte v dialogovém okně pomocí roletky.
 
 ![](./media/monografie/image27.png){width=550}
+
+Všechny typy exportu, výběr licence a sbírky i přepis metadat popisuje stránka [Export](../obecne_postupy/export.md).

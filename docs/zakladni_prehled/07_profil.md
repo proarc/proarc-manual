@@ -49,6 +49,19 @@ uspořádaný seznam:
 
 ![](./media/07_profil/image6.png){width=250 .center .bordered}
 
+### Preferované katalogy
+
+Katalogy, ze kterých čerpáte nejčastěji, si můžete posunout na začátek nabídky. V části **Preferované katalogy** klikněte na **Upravit**, zaškrtněte je a uložte.
+
+![](./media/07_profil/image21.png){.bordered}
+
+Vybrané katalogy se pak zobrazí jako první při načtení dat z katalogu, a to při zakládání objektu i záměru ve Workflow. První z nich je rovnou předvybraný.
+
+![](./media/07_profil/image22.png){.bordered}
+
+!!! note "Pořadí nejde měnit"
+    Když zaškrtnete více katalogů, jejich vzájemné pořadí určuje ProArc. Pokud chcete mít určitý katalog vždy předvybraný, zaškrtněte jen ten. Vyhledávání autorit se nastavení netýká.
+
 ### Rozbalení formuláře
 
 Ve výchozím stavu zůstávají prázdná pole formuláře sbalená, což zlepšuje
@@ -160,7 +173,8 @@ Editace v importu:
 ## Nastavení - Osobní nastavení
 
 V sekci **Osobní nastavení** můžete upravit pouze ty hodnoty, které jsou
-v polích otevřených pro editaci, jsou to jméno, příjmení a heslo.
+v polích otevřených pro editaci. Heslo si změní každý, jméno a příjmení
+jen uživatel s oprávněním upravovat uživatele.
 
 Tlačítko **Uložit** se aktivuje pouze po změně některého z údajů.
 
@@ -168,3 +182,7 @@ Uživatelé s rolí user mohou změnit heslo pouze zde (nikoli v
 Administraci, která pro ně není přístupná).
 
 ![](./media/07_profil/image20.png)
+
+### Moje oprávnění
+
+Pod svým jménem vidíte, které funkce smíte v ProArcu používat. Seznam je jen pro čtení, oprávnění mění správce v **Administraci**.

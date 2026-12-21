@@ -1,5 +1,5 @@
 site_name: ProArc - uživatelská dokumentace
-site_url: https://mydomain.org/mysite
+site_url: https://proarc.cz/
 theme:
   logo: images/logo-proarc-7.svg
   favicon: images/favicon.ico
@@ -73,10 +73,24 @@ nav:
       - Přehled užitečných funkcí: uzitecne_funkce/prehled_funkci.md
       - Popis obrazových dat:
           - Funkce označit řadu: jak_zpracovat_dokument/periodika_oznacit_radu.md
+          - Rozřazení stran do více čísel: uzitecne_funkce/rozrazeni_stran.md
       - Metadata:
         - Hromadné zakládání NDK Čísel: jak_zpracovat_dokument/hromadne_zakladani_NDK_cisel_pres_funkci_Vice.md
+        - Sbalování elementů formuláře: uzitecne_funkce/sbalovani_elementu_formulare.md
+        - Autorskoprávní metadata: uzitecne_funkce/autorskopravni_metadata_copyrightMD.md
+        - Donátor: uzitecne_funkce/donator.md
+        - Stejné PDF k více článkům: uzitecne_funkce/pdf_k_vice_clankum.md
       - Import dat:
           - Reimport dat do ProArcu: uzitecne_funkce/reimport_dat.md
+          - Software (PREMIS): uzitecne_funkce/software.md
+      - Procesy a export:
+          - Export: obecne_postupy/export.md
+          - Akce ve Správě procesů: uzitecne_funkce/akce_ve_sprave_procesu.md
+          - Odložené procesy a priority: uzitecne_funkce/odlozene_procesy_a_priority.md
+      - Správa dat:
+          - Statistiky: uzitecne_funkce/statistiky.md
+          - Hromadné mazání objektů: uzitecne_funkce/hromadne_mazani.md
+          - Převod MODS na verzi 3.8: uzitecne_funkce/prevod_mods_3_8.md
 markdown_extensions:
   - admonition
   - pymdownx.details

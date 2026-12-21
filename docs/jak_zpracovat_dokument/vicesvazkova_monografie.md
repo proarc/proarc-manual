@@ -1,8 +1,11 @@
-# NDK Vícedílná monografie
+# NDK Vícesvazek
 
 Vícedílná monografie by se dala ve zkratce definovat tím, že musí
 obsahovat dvě úrovně popisu: titul vícedílné monografie a více
 jednotlivých svazků (dílů).
+
+!!! note "Změna názvu modelu"
+    Model **NDK Vícesvazek** se dříve jmenoval NDK Vícedílná monografie. Kromě knih v něm zpracujete i vícesvazkové **mapy, grafiky a hudebniny**. Druh dokumentu určuje pole **Typ zdroje**.
 
 Aby bylo možné titul zpracovat jako vícedílnou monografii podle
 standardů NDK, musí katalogizační záznam obsahovat přesně definovanou
@@ -24,7 +27,7 @@ se dialogové okno určené pro zakládání všech typů dokumentů (modelů).
 
 ![](./media/vicesvazkova_monografie/image1.png)
 
-Z roletky modelů vyberte typ objektu model **NDK Vícedílná monografie**
+Z roletky modelů vyberte typ objektu model **NDK Vícesvazek**
 - ten představuje **titulovou úroveň** celé monografie. Tato úroveň
 bude nadřazená jednotlivým svazkům (dílům), které přidáte následně.
 
@@ -85,8 +88,8 @@ svazek (díl) monografie.
 
 Opět se otevře dialogové okno shodné pro zakládání všech modelů (typů
 dokumentů). Výběr modelu je přednastaven na ten, u něhož se předpokládá,
-že sem patří (v případě NDK Vícedílné monografie je to **Svazek
-Vícedílné monografie**).
+že sem patří (v případě NDK Vícesvazku je to **NDK Svazek
+Vícesvazku**).
 
 Zvolte **pozici**, kam se nový objekt ve struktuře vloží: **Na konec**,
 nebo **Za vybraný** (nový svazek se vloží za aktuálně označený).
@@ -131,6 +134,28 @@ pozice, do pole Pozice zadejte cílové pořadí (např. 2), potvrďte
 kliknutím na **Přesunout**. Následně změnu **uložte**.
 
 ![](./media/vicesvazkova_monografie/image13.png)
+
+## Mapy, grafiky a hudebniny ve více svazcích
+
+Postup je stejný jako u vícesvazkové monografie, jen navíc nastavíte typ zdroje:
+
+1. Založte titul jako **NDK Vícesvazek** a pod něj svazky jako **NDK Svazek Vícesvazku**.
+2. V popisných metadatech titulu vyberte v poli **Typ zdroje** druh dokumentu: `Text`, `Kartografický`, `Statický obraz`, nebo `Notovaná hudba`.
+3. Nový svazek typ zdroje převezme z titulu. U svazků založených dřív nebo načtených z katalogu ho zkontrolujte.
+4. Změny uložte.
+
+![](./media/vicesvazkova_monografie/image41.png){.bordered}
+
+!!! warning "Upozornění"
+    Pokud typ zdroje u svazku chybí, ProArc při uložení doplní `Text`.
+
+Jednosvazkové dokumenty dál zakládejte jako **NDK Kartografický dokument**, **NDK Grafika** nebo **NDK Hudebnina**.
+
+### Vyhledání podle typu zdroje
+
+V **Hledat → Pokročilé hledání** vyberte v poli **Typ zdroje** požadovaný druh a klikněte na **Vyhledat**. Filtr se zobrazí, když máte v poli **Model** zvoleno `Vše`, `NDK Vícesvazek` nebo `NDK Svazek Vícesvazku`.
+
+![](./media/vicesvazkova_monografie/image42.png){.bordered}
 
 ## Načtení dat
 
@@ -390,3 +415,5 @@ nakonfigurována.
 Cílové umístění exportu zvolte v dialogovém okně pomocí roletky.
 
 ![](./media/vicesvazkova_monografie/image40.png){width=500}
+
+Všechny typy exportu, výběr licence a sbírky i přepis metadat popisuje stránka [Export](../obecne_postupy/export.md).

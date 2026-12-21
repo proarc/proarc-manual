@@ -198,3 +198,5 @@ Archivní balíčky slouží pro dlouhodobé uložení dokumentů na externí
 úložiště mimo ProArc. Jejich vytvoření a export probíhá obdobně jako u
 balíčků NDK PSP - v nabídce exportu pouze zvolte jiný typ:
 **Archivace**.
+
+Všechny typy exportu, výběr licence a sbírky i přepis metadat popisuje stránka [Export](../obecne_postupy/export.md).
