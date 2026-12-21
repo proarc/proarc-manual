@@ -91,10 +91,10 @@ dokumentů). Výběr modelu je přednastaven na ten, u něhož se předpokládá
 že sem patří (v případě NDK Vícesvazku je to **NDK Svazek
 Vícesvazku**).
 
-![](./media/vicesvazkova_monografie/image9.png){width=600 .bordered}
-
 Zvolte **pozici**, kam se nový objekt ve struktuře vloží: **Na konec**,
 nebo **Za vybraný** (nový svazek se vloží za aktuálně označený).
+
+![](./media/vicesvazkova_monografie/image9.png){width=600 .bordered}
 
 Opět si můžete vybrat mezi:
 
