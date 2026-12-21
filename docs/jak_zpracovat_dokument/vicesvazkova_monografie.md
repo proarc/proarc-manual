@@ -34,7 +34,7 @@ bude nadřazená jednotlivým svazkům (dílům), které přidáte následně.
 !!! tip "Tip"
     Doporučujeme využít **funkci pro načtení metadat z katalogu** - tím se předejde ručnímu vyplňování a zajistí se správné naplnění povinných polí podle standardů NDK.
 
-![](./media/vicesvazkova_monografie/image2.png){width=600}
+![](./media/vicesvazkova_monografie/image2.png){width=600 .bordered}
 
 Nejprve zvolte katalog a kritérium vyhledávání (např. **signatura**,
 **ISBN**, **číslo ČNB** apod.). Zadejte hledaný výraz a potvrďte
@@ -91,10 +91,10 @@ dokumentů). Výběr modelu je přednastaven na ten, u něhož se předpokládá
 že sem patří (v případě NDK Vícesvazku je to **NDK Svazek
 Vícesvazku**).
 
+![](./media/vicesvazkova_monografie/image9.png){width=600 .bordered}
+
 Zvolte **pozici**, kam se nový objekt ve struktuře vloží: **Na konec**,
 nebo **Za vybraný** (nový svazek se vloží za aktuálně označený).
-
-![](./media/vicesvazkova_monografie/image9.png){width=600}
 
 Opět si můžete vybrat mezi:
 
