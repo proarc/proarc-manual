@@ -1,5 +1,5 @@
 site_name: ProArc - uživatelská dokumentace
-site_url: https://proarc.cz/
+site_url: https://proarc.github.io/proarc-manual/
 theme:
   logo: images/logo-proarc-7.svg
   favicon: images/favicon.ico
