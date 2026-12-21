@@ -3,7 +3,7 @@
 
 **E-mailová skupina pro uživatele** sloužící k zasílání přehledu novinek: [https://groups.google.com/g/proarc-users/about](https://groups.google.com/g/proarc-users/about) 
 
-Členy vývojového týmu jsou zástupci Knihovny AV ČR, Moravské zemské knihovny v Brně, Studijní a vědecké knihovny v Hradci Králové a městské knihovně v Praze
+Členy vývojového týmu jsou zástupci Knihovny AV ČR, Moravské zemské knihovny v Brně, Studijní a vědecké knihovny v Hradci Králové, Městské knihovny v Praze a [Vědecké knihovny v Olomouci](https://www.vkol.cz/)
 
 **Hlavní kontakt**: [info@proarc.cz](mailto:info@proarc.cz)
 
