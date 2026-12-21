@@ -48,6 +48,7 @@ copyright: Copyright &copy; 2025 Knihovna Akademie věd ČR, v. v. i.
 nav:
   - Úvod:
       - Obsah: index.md
+      - Nové funkce 2026: changelog/novinky_2026.md
       - O systému ProArc: o_proarcu.md
       - Historie projektu a financování: historie_projektu_a_financovani.md
       - Kontakt: kontakt.md

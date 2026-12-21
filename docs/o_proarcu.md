@@ -11,6 +11,15 @@ Systém je volně dostupný pod licencí [GNU GPLv3](https://github.com/proarc/p
 
 !!! info "Aktuální verze ProArcu"
 
+    === "Novinky 2026"
+
+        - **Podpora standardů NDK zveřejněných v roce 2025** a formátu MODS 3.8.
+        - **Rychlejší práce s periodiky**: zakládání čísel a rozřazení stran.
+        - **Přihlášení přes Keycloak**, priority procesů a statistiky.
+        - **Export do Krameria 7** s výběrem sbírky a přepisem metadat.
+
+        [:octicons-arrow-right-24: Zobrazit nové funkce](./changelog/novinky_2026.md)
+
     === "4.3.4"
 
         - **Implementace nových Definic metadatových formátů (DMF)** se zaměřením na elektronické publikace.
@@ -65,4 +74,3 @@ Systém v současnosti podporuje popis a zpracování:
 
 Systémy, které navazují nebo poskytují dostupnou funkcionalitu
  - Systém Kramerius [https://github.com/ceskaexpedice/kramerius](https://github.com/ceskaexpedice/kramerius)
-
