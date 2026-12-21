@@ -20,14 +20,6 @@ Systém je volně dostupný pod licencí [GNU GPLv3](https://github.com/proarc/p
 
         [:octicons-arrow-right-24: Zobrazit nové funkce](./changelog/novinky_2026.md)
 
-    === "4.3.4"
-
-        - **Implementace nových Definic metadatových formátů (DMF)** se zaměřením na elektronické publikace.
-        - **Optimalizace uživatelské práce a rozhraní** pro rychlejší paginaci, přehlednější správu importů a flexibilnější práci s uživatelskými rolemi.
-        - **Optimalizace interních procesů** a rozšíření možností hromadných operací nad daty.
-
-        [:octicons-arrow-right-24: Zobrazit přehled hlavních změn](./changelog/v43x.md)
-
     === "5.0.3"
             
         - **Zahrnuje úpravy z předchozích verzí**
@@ -36,6 +28,14 @@ Systém je volně dostupný pod licencí [GNU GPLv3](https://github.com/proarc/p
             - kontejnerizaci aplikace (Docker).
 
         [:octicons-arrow-right-24: Zobrazit přehled hlavních změn](./changelog/v50x.md)
+
+    === "4.3.4"
+
+        - **Implementace nových Definic metadatových formátů (DMF)** se zaměřením na elektronické publikace.
+        - **Optimalizace uživatelské práce a rozhraní** pro rychlejší paginaci, přehlednější správu importů a flexibilnější práci s uživatelskými rolemi.
+        - **Optimalizace interních procesů** a rozšíření možností hromadných operací nad daty.
+
+        [:octicons-arrow-right-24: Zobrazit přehled hlavních změn](./changelog/v43x.md)
 
 ## Podporované typy dokumentů
 Systém v současnosti podporuje popis a zpracování:
@@ -48,7 +48,7 @@ Systém v současnosti podporuje popis a zpracování:
 
 ## Funkce systému
 - Evidence digitalizačního workflow.
-- Import skenů, konverze do JPG2000, prioritizace importu, správa zařízení.
+- Import skenů, konverze do JPEG 2000, prioritizace importu, správa zařízení.
 - Generování UUID
 - Popis skenů a celého dokumentu s uživatelsky volitelným nastavením obrazovek.
 - Převedení katalogizačního záznamu MARC → MODS, editace metadat.
@@ -62,15 +62,17 @@ Systém v současnosti podporuje popis a zpracování:
 - Tvorba nového ALTO/OCR pomocí [Projektu PERO OCR](https://pero-ocr.fit.vutbr.cz/index).
 - Převod PDF dokumentů do archivního formátu PDF/A.
 - Doplnění odkazu na digitalizovaný dokument do knihovního katalogu.
+- Statistiky produkce a využití úložiště.
+- Přihlášení místním účtem, nebo přes Keycloak.
 - Volitelná barevnost aplikace.
 
 ## Technologie
 
   * Open-source řešení (licence GNU GPLv3)
-  * Fedora Commons repository >> Akubra
+  * Akubra (úložiště digitálních objektů)
   * Java
   * PostgreSQL
-  * Kakadu - použití pro vytvoření JPG2000.
+  * Kakadu - použití pro vytvoření JPEG 2000.
 
 Systémy, které navazují nebo poskytují dostupnou funkcionalitu
  - Systém Kramerius [https://github.com/ceskaexpedice/kramerius](https://github.com/ceskaexpedice/kramerius)

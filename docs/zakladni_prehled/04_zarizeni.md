@@ -17,11 +17,8 @@ V přehledu zařízení můžete:
 
 - odstranit zařízení (pouze z obrazovky detailního nastavení).
 
-![Obsah obrázku text, snímek obrazovky, Písmo, číslo Obsah generovaný
-pomocí AI může být
-nesprávný.](./media/04_zarizeni/image1.png)
+![Seznam zařízení](./media/04_zarizeni/image1.png)
 
 Odstranit lze zařízení jen z obrazovky detailního nastavení:
 
-![Obsah obrázku text, snímek obrazovky, číslo, Písmo Obsah generovaný
-pomocí AI může být nesprávný.](./media/04_zarizeni/image2.png)
+![Detailní nastavení zařízení](./media/04_zarizeni/image2.png)

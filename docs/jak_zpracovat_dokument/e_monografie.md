@@ -25,12 +25,12 @@ dlouhodobou archivaci.
 Model **NDK Svazek eMonografie** je určen pro zpracování elektronické
 monografické publikace jako samostatného dokumentu. Na rozdíl od
 periodik nejde o opakovaně vydávaný titul, ale o uzavřený celek. Tento
-model odpovídá [standardům digitalizace stanoveným Národní knihovnou ČR](https://standardy.ndk.cz/ndk/standardy-digitalizace/DMF_ebornmonografie_3.0_final.pdf).
+model odpovídá [standardům digitalizace stanoveným Národní knihovnou ČR](https://standardy.ndk.cz/standardy-digitalizace/DMF_eborn_monografie_3.1_final.pdf).
 
 ## Založení objektu
 
-Po přihlášení do nového klienta ProArcu klikněte na horní záložku a
-zvolte **Nový objekt**:
+Po přihlášení do ProArcu klikněte na horní navigační liště na
+**Nový objekt**:
 
 ![](./media/e_monografie/image1.png)
 
@@ -64,8 +64,8 @@ z katalogu:
     
     Pokud použijete pouze **Vytvořit**, je potřeba dokument později vyhledat v úložišti (např. podle modelu a názvu nebo např. kombinací modelu a identifikátoru).
 
-V případě že ProArc upozorní na nevalidní data, objekt se přesto uloží.
-Metadata můžete následně upravit v otevřeném formuláři.
+Pokud ProArc upozorní na nevalidní data, můžete objekt přesto uložit.
+Metadata pak můžete upravit v otevřeném formuláři.
 
 !!! info "Povinnosti vyplnění formuláře jsou následující:"
     - **M** - mandatory (povinně vyplnit - element je součástí každého
@@ -128,16 +128,16 @@ z disku počítače.
 
 ![](./media/e_monografie/image10.png)
 
-V nové verzi klienta není třeba PDF samostatně ukládat - dokument se
-uloží automaticky.
+PDF není třeba samostatně ukládat - dokument se uloží automaticky.
 
 Pokud omylem načtete nesprávný soubor, můžete ho smazat, nahradit jiným
 nebo s ním dále pracovat (např. přiblížení, generování PDF/A).
 
 ## Přidělení URN:NBN
 
-Přidělení URN:NBN je povinné pro export dokumentů ve formátu NDK PSP a
-archivních balíčků.
+Aby bylo možné dokument exportovat pro zveřejnění v digitální knihovně
+(Kramerius), ve formátu NDK PSP nebo pro archivaci, je nutné přidělit
+URN:NBN.
 
 URN:NBN lze přidělit dvěma způsoby:
 
@@ -155,7 +155,7 @@ Po kliknutí na tlačítko **URN:NBN** se otevře dialogové
 okno. Zde v rozbalovacím seznamu zvolte příslušného registrátora, který
 je určen v konfiguraci systému ProArc.
 
-Po úspěšné registraci obdržíte zpětnou vazbu přímo od Resolveru.
+Po úspěšné registraci obdržíte zpětnou vazbu přímo od resolveru.
 
 ![](./media/e_monografie/image13.png)
 
@@ -171,7 +171,7 @@ upozorní a další registraci neprovede.
 Jakmile má dokument přidělený identifikátor URN:NBN, je možné jej
 exportovat jako balíček ve formátu NDK PSP.
 
-Balíček NDK PSP je určen zejména pro importy do Digitální knihovny
+Balíček NDK PSP je určen zejména pro importy do digitální knihovny
 (systém Kramerius) využívající image server. V některých případech je
 také předáván do Národní digitální knihovny v rámci projektů VISK nebo
 pro potřeby replikace.

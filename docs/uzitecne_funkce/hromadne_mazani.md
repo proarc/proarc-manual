@@ -11,7 +11,7 @@ Funkce **Hromadné mazání** smaže najednou více objektů podle seznamu PID.
 
 ## Postup
 
-1. V menu **Administrace** (ikona ⋮) zvolte **Hromadné mazání**. Položku vidí jen uživatelé s oprávněním mazat objekty.
+1. V menu **Administrace** (ikona ⋮) zvolte **Hromadné mazání**. Potřebujete k tomu oprávnění **Smazat trvale** a [přístup do Administrace](../zakladni_prehled/05_administrace.md).
 
     ![](./media/hromadne_mazani/image1.png){width=500 .centered}
 

@@ -19,25 +19,28 @@ optimalizován pro Google Chrome a Firefox.
 Administrátor vám vytvoří uživatelský účet, přidělí iniciální heslo a
 sdělí webovou adresu aplikace, na které se můžete snadno přihlásit:
 
-![](./media/01_prihlaseni/image1.png){ width=500 align:center }
+![Přihlašovací obrazovka](./media/01_prihlaseni/image1.png){ width=500 .center }
+
+Pokud vaše knihovna používá přihlášení přes **Keycloak**, pole pro jméno a heslo se nezobrazí. Klikněte na **Přihlásit** a údaje zadejte na přihlašovací stránce, na kterou vás ProArc přesměruje.
 
 **Horní navigační lišta je dostupná ve všech částech aplikace a je rozdělena na**:
 
 **1\. zpracovatelské funkce** - import, správa procesů, hledání, zakládání
 nových objektů
 
-**2\. informační a uživatelské funkce** - profil (nastavení), zařízení,
-informace o verzi a jazykové nastavení.
+**2\. informační a uživatelské funkce** - statistiky, zařízení a software,
+administrace, informace o verzi, profil (nastavení) a jazykové nastavení.
 
-![](./media/01_prihlaseni/image2.png)
+Položky **Zařízení a software** a **Administrace** vidí jen uživatelé
+s příslušným oprávněním.
+
+![Horní navigační lišta](./media/01_prihlaseni/image2.png)
 
 Navigační lišta umožňuje přechod mezi jednotlivými funkcemi a oblastmi
 systému. A také návrat do úložiště (pomocí tlačítka **Hledat** nebo
 kliknutím na logo **PROARC**):
 
-![Obsah obrázku text, snímek obrazovky, Písmo, řada/pruh Obsah
-generovaný pomocí AI může být
-nesprávný.](./media/01_prihlaseni/image3.png)
+![Návrat do úložiště přes logo ProArc nebo tlačítko Hledat](./media/01_prihlaseni/image3.png)
 
 ## Čas do vypršení přihlášení
 

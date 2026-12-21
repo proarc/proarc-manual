@@ -24,11 +24,15 @@ Přehled funkcí, které v ProArcu přibyly v roce 2026 díky projektu podpořen
 
 ## Nové standardy a metadata
 
-- **Aktualizované standardy NDK.** Formuláře odpovídají standardům zveřejněným v roce 2025. Vícedílné monografie se nově zakládají jako **NDK Vícesvazek** a **NDK Svazek Vícesvazku**. [Postup](../jak_zpracovat_dokument/vicesvazkova_monografie.md)
+- **Aktualizované standardy NDK.** Formuláře odpovídají standardům zveřejněným v roce 2025. Vícesvazkové monografie se nově zakládají jako **NDK Vícesvazek** a **NDK Svazek Vícesvazku**. [Postup](../jak_zpracovat_dokument/vicesvazkova_monografie.md)
 - **MODS 3.8.** Záznamy stažené z katalogu se převádějí podle nové šablony. Starší záznamy v úložišti převede správce jednou hromadnou akcí. [Postup](../uzitecne_funkce/prevod_mods_3_8.md)
 - **Autorskoprávní metadata a licence Creative Commons.** Lze je zapsat přímo ve formuláři. [Postup](../uzitecne_funkce/autorskopravni_metadata_copyrightMD.md)
 - **Donátor v exportu.** Údaj o financování digitalizace se zapisuje do NDK PSP i do archivního balíčku. [Postup](../uzitecne_funkce/donator.md)
 - **METS 1.9.1 a ALTO 4.4.** Při importu ProArc přijme soubory ALTO ve verzích 2.0 až 4.4. Správce může v konfiguraci vyžadovat jen jednu z nich.
+
+??? question "Jak je to s podporou standardů zveřejněných v roce 2026?"
+
+    ProArc podporuje standardy NDK zveřejněné v prosinci 2025. Podpora novějších verzí, které Národní knihovna ČR vydala v říjnu a prosinci 2026, bude součástí rozvoje v roce 2027.
 
 ## Rychlejší práce s periodiky
 

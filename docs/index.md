@@ -70,6 +70,6 @@ Podporuje [standardy Národní digitální knihovny (NDK)](https://standardy.ndk
 
     Máte zájem o setkání uživatelů ProArcu s prostorem pro diskusi a sdílení zkušeností? Napište nám téma, kterému by se měla věnovat pozornost.
 
-    [:octicons-arrow-right-24: Narhnout téma](https://forms.gle/1Tkk3zjR5UfjwBE3A)
+    [:octicons-arrow-right-24: Navrhnout téma](https://forms.gle/1Tkk3zjR5UfjwBE3A)
 
 </div>

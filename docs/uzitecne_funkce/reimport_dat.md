@@ -1,7 +1,3 @@
----
-status: new
----
-
 # Reimporty do ProArcu
 
 ProArc umožňuje import již digitalizovaných a dříve zpracovaných
@@ -28,7 +24,7 @@ jsou popsány tři nejběžnější:
     Pro tento typ importu je určen importní profil `NDK PSP`.
 
 - **Import FOXML**  
-    Pokud je k dispozici pouze FOXML formát digitalizovaného dokumentu (např. kopie exportovaná z digitální knihovny Kramerius), lze jej naimportovat do ProArcu, upravit a následně znovu exportovat pro Krameria.  
+    Pokud je k dispozici pouze FOXML formát digitalizovaného dokumentu (např. kopie exportovaná z digitální knihovny Kramerius), lze jej naimportovat do ProArcu, upravit a následně znovu exportovat do Krameria.  
 
     FOXML však neobsahuje data, ze kterých by bylo možné vytvořit všechny datastreamy potřebné pro export NDK PSP nebo archivního balíčku. V tomto případě je tedy možné opět exportovat pouze FOXML.  
  
@@ -78,4 +74,4 @@ Alternativně lze ve Správě procesů uložený dokument označit. Pod lištou 
 
 ![](./media/import-a-vice/image6.png)
 
-Vlastníkem objektu se stává uživatel, který import spustil, a to bez ohledu na původního vlastníka dokumentu
+Vlastníkem objektu se stává uživatel, který import spustil, a to bez ohledu na původního vlastníka dokumentu.

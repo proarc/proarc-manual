@@ -26,7 +26,7 @@ formulářů.
 ![](./media/08_jazyk/image3.png)
 
 **CS/EN** - v této kombinaci je prostředí v češtině, pouze označení
-polí ve formulářích a seznamy povolných hodnot v polích jsou
+polí ve formulářích a seznamy povolených hodnot v polích jsou
 v angličtině, tj. tyto termíny odpovídají názvům elementů a hodnotám
 uloženým v metadatech (MODS) a tomu, jak jsou popsány ve standardu
 Národní knihovny.

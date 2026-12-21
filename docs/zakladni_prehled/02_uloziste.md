@@ -23,9 +23,7 @@ dokumentů](../jak_zpracovat_dokument/typy_dokumentu.md).
 Zobrazené údaje (sloupce) se mohou lišit podle individuálního nastavení
 [vašeho profilu](../zakladni_prehled/07_profil.md).
 
-![Obsah obrázku text, snímek obrazovky, software, Počítačová ikona Obsah
-generovaný pomocí AI může být
-nesprávný.](./media/02_uloziste/image1.png)
+![Obrazovka úložiště se dvěma podokny](./media/02_uloziste/image1.png)
 
 ## Hledání v úložišti
 
@@ -54,6 +52,9 @@ Pro efektivní hledání dodržujte následující pravidla:
 
 - Roletková pole odpovídají přesně sloupcům v zobrazení.
 
+- Pole **Typ zdroje** se zobrazí, když máte v poli **Model** zvoleno `Vše`,
+  `NDK Vícesvazek` nebo `NDK Svazek Vícesvazku`.
+
 - Po zadání hodnoty do pole se vpravo zobrazí červený křížek pro její
   vymazání.
 
@@ -80,24 +81,33 @@ Do tohoto pole můžete zadat např.:
 
 - signaturu, ID katalogového záznamu (např. pole 001, sysno).
 
-### Hledání ve smazaných
+### Hledat ve smazaných
 
-**Hledání ve smazaných** objektech funguje podobně jako Rozšířené
-hledání, ale pracuje s jinou datovou množinou. Zatímco rozšířené hledání
-prohledává aktivní objekty, hledání ve smazaných cílí na objekty
-označené k vymazání. Tyto objekty se běžně nezobrazují, ale zůstávají v
+Záložka **Hledat ve smazaných** funguje podobně jako **Pokročilé
+hledání**, ale pracuje s jinou datovou množinou. Zatímco pokročilé hledání
+prohledává aktivní objekty, zde hledáte mezi objekty
+označenými k vymazání. Tyto objekty se běžně nezobrazují, ale zůstávají v
 databázi se speciálním příznakem.
 
-![Obsah obrázku text, Písmo, číslo, řada/pruh Obsah generovaný pomocí AI
-může být
-nesprávný.](./media/02_uloziste/image3.png)
+![Hledat ve smazaných a tlačítko Obnovit objekt](./media/02_uloziste/image3.png)
 
 !!! warning "Upozornění" 
-    Při mazání se odstaňují vazby mezi objekty.
+    Při mazání se odstraňují vazby mezi objekty.
 
 S nalezenými objekty můžete dál pracovat - např. je obnovit. Obnovit
 lze zpravidla pouze horní úroveň objektu (např. bez připojených částí či
 stran).
+
+Záložku vidí jen uživatelé s oprávněním **Smazat trvale**.
+
+### Hledat v sirotcích
+
+**Sirotci** jsou objekty, které ztratily vazbu na nadřazený objekt,
+například strany bez čísla nebo svazku. Najdete je na záložce **Hledat
+v sirotcích**. Před hledáním doporučujeme v menu **Administrace** (ikona ⋮)
+spustit **Indexovat do SOLR nadřazených objektů**.
+
+Záložku vidí jen uživatelé s oprávněním **Systémový admin**.
 
 ## Třídění v úložišti
 

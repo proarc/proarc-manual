@@ -49,7 +49,7 @@ vytvořil.
 
 Aktuální stav importu můžete sledovat ve **Správě procesů**. V případě
 souběžného spuštění více dávek budete automaticky přesměrováni do
-**Správy importních procesů**, kde si můžete **Zobrazit frontu
+**Správy procesů**, kde si můžete **Zobrazit frontu
 načítání**.
 
 V tabulkovém zobrazení uvidíte průběh importu jednotlivých dávek.  
@@ -62,7 +62,7 @@ Je proto nutné kliknout na možnost **Zpět na seznam všech procesů**.
 ![](./media/03_import/image3.png)
 
 Ve Správě procesů můžete vyfiltrovat a zobrazit i jiný stav (např.
-Načítání, Načteno, Exportováno atd. atd.) nebo využít filtrování podle
+Načítání, Načteno, Exportováno atd.) nebo využít filtrování podle
 jiných parametrů.
 
 Co můžete s procesem dál udělat, popisuje stránka [Akce ve Správě procesů](../uzitecne_funkce/akce_ve_sprave_procesu.md).
